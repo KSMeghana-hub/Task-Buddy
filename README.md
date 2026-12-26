@@ -1,6 +1,11 @@
 # Task Buddy – Your Friendly Task Manager
 
 Task Buddy is a simple and user-friendly task management application built using React. It helps users organize daily tasks, manage priorities, track progress, and stay productive.
+## Live Demo
+
+Try the application here:
+
+🚀 https://task-buddy-pi-sage.vercel.app/
 
 ## Features
 

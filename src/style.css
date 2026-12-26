@@ -1,0 +1,251 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #071c18, #103b30, #172b25);
+  color: #f0fdf4;
+}
+
+.App {
+  max-width: 800px;
+  margin: auto;
+  padding: 38px;
+  background: #19382f;
+  border: 1px solid #376453;
+  border-radius: 24px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.4);
+}
+
+header {
+  text-align: center;
+  padding: 25px;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, #244d3d, #315b45);
+  border-radius: 18px;
+  border-bottom: 3px solid #d6ad60;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #f4d28b;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  color: #d1e4d6;
+  margin-top: 8px;
+}
+
+.task-form {
+  padding: 22px;
+  background: #102c25;
+  border: 1px solid #426b54;
+  border-radius: 18px;
+  margin-bottom: 28px;
+}
+
+#inp {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+#inp input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  background: #24473a;
+  border: 2px solid #66866b;
+  border-radius: 12px;
+  font-size: 16px;
+  color: white;
+  outline: none;
+}
+
+#inp input::placeholder {
+  color: #b2c8b5;
+}
+
+#inp input:focus {
+  border-color: #e3bd70;
+}
+
+#inp button {
+  background: linear-gradient(135deg, #d6ad60, #b88a3b);
+  color: #172b20;
+  border: none;
+  padding: 14px 23px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#inp button:hover {
+  background: #f0ce8a;
+}
+
+#btns {
+  display: flex;
+  gap: 15px;
+}
+
+#btns select {
+  flex: 1;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  outline: none;
+}
+
+#btns select:first-child {
+  background: #49321e;
+  color: #ffd18a;
+  border: 2px solid #b8894a;
+}
+
+#btns select:last-child {
+  background: #163d34;
+  color: #9de4bd;
+  border: 2px solid #438b69;
+}
+
+.task-list {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  margin-bottom: 14px;
+  background: #24473a;
+  border: 1px solid #466b56;
+  border-left: 6px solid #d6ad60;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.task-list li:hover {
+  transform: translateY(-3px);
+  border-color: #d6ad60;
+}
+
+.task-list small {
+  display: block;
+  color: #b6d0bd;
+  margin-top: 7px;
+}
+
+.task-list li.completed {
+  background: #1d4034;
+  border-left-color: #65d69a;
+}
+
+.task-list li.completed span {
+  text-decoration: line-through;
+  color: #a3b7a9;
+}
+
+.task-list li > div:last-child {
+  display: flex;
+  gap: 8px;
+}
+
+.task-list button {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task-list button:first-child {
+  background: #23865b;
+}
+
+.task-list button:first-child:hover {
+  background: #35aa75;
+}
+
+.task-list button:last-child {
+  background: #b94343;
+}
+
+.task-list button:last-child:hover {
+  background: #e05252;
+}
+
+.progrss-tracker {
+  padding: 22px;
+  background: linear-gradient(135deg, #244d3d, #315b45);
+  border-radius: 16px;
+  color: #f4d28b;
+  font-weight: 700;
+  border: 1px solid #66866b;
+}
+
+.progress-bar {
+  height: 14px;
+  background: #102c25;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 14px;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #d6ad60, #f5dc9b);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.clear-btn {
+  display: block;
+  margin: 22px auto 0;
+  padding: 13px 25px;
+  background: #a83c3c;
+  color: white;
+  border: none;
+  border-radius: 11px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #d64c4c;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .App {
+    padding: 20px;
+  }
+
+  #inp {
+    flex-direction: column;
+  }
+
+  #btns {
+    flex-direction: column;
+  }
+
+  .task-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,16 +1,66 @@
-# React + Vite
+# Task Buddy – Your Friendly Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Task Buddy is a simple and user-friendly task management application built using React. It helps users organize daily tasks, manage priorities, track progress, and stay productive.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new tasks.
+- Set task priorities (High, Medium, Low).
+- Organize tasks by category (General, Work, Personal).
+- Mark tasks as completed or undo completion.
+- Delete individual tasks.
+- Clear all tasks.
+- Track task completion with a progress bar.
+- Save tasks using browser Local Storage.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
+- Browser Local Storage
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone this repository:
+
+   `git clone https://github.com/KSMeghana-hub/Task-Buddy.git`
+
+2. Navigate to the project folder:
+
+   `cd Task-Buddy`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL shown in your terminal.
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── TaskForm.jsx
+│   ├── TaskList.jsx
+│   └── ProgressTracker.jsx
+├── App.jsx
+├── main.jsx
+└── style.css
+```
+
+## Author
+
+**KS Meghana**
+
+GitHub: https://github.com/KSMeghana-hub
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
